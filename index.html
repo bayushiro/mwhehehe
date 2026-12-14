@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>something</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Ambient soft gradient blobs & floating decorations -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div id="floating-decor" class="floating-decor"></div>
+  </div>
+
+  <!-- Confetti & scattering hearts overlay for Page 3 -->
+  <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
+  <div id="hearts-burst" class="hearts-burst" aria-hidden="true"></div>
+
+  <main class="app-stage">
+    <!-- HALAMAN 1 — LANDING PAGE -->
+    <section id="page-landing" class="page page-active" aria-labelledby="landing-title">
+      <div class="card landing-card">
+        <div class="card-media">
+          <img
+            class="meme-photo"
+            src="assets/landing-meme.jpg"
+            alt="Meme lucu hai mau nanya"
+          />
+        </div>
+
+        <h1 id="landing-title" class="title-display">HAII, Mau nanya hehe</h1>
+
+        <div class="action-area">
+          <button id="btn-start" class="btn btn-primary" type="button">
+            <span>Let's see ♡</span>
+          </button>
+        </div>
+
+        <div class="card-sparkles" aria-hidden="true">
+          <span class="mini-flower f1">✿</span>
+          <span class="mini-star s1">✦</span>
+          <span class="mini-heart h1">♡</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 2 — THE QUESTION -->
+    <section id="page-question" class="page" aria-labelledby="question-title" aria-hidden="true">
+      <div id="question-card" class="card question-card">
+        <div class="card-media question-media">
+          <img
+            class="meme-photo"
+            src="assets/question-meme.jpg"
+            alt="Meme lucu nanya kamu masih suka aku nggak"
+          />
+        </div>
+
+        <h1 id="question-title" class="title-question">Kamu masih suka aku nggak?</h1>
+
+        <div id="choice-row" class="choice-row">
+          <button id="btn-yes" class="btn btn-yes" type="button">
+            <span>Masihhhhh</span>
+          </button>
+          <button id="btn-no" class="btn btn-no" type="button">
+            <span>Enggak</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 3 — THE HAPPY ENDING -->
+    <section id="page-happy" class="page" aria-labelledby="happy-title" aria-hidden="true">
+      <div class="card happy-card">
+        <div class="cat-stage">
+          <div class="cat-glow" aria-hidden="true"></div>
+          <img
+            id="yippie-cat"
+            class="yippie-cat"
+            src="assets/yippie-cat.gif"
+            alt="Kucing orange menari dan melompat kegirangan YIPPIEEE"
+            width="200"
+            height="200"
+          />
+        </div>
+
+        <h1 id="happy-title" class="title-yippie">MANTAPPPPPP</h1>
+        <p class="happy-main">AKU JUGA MASIH SUKA KAMUU</p>
+        <p class="happy-note">Hehehe, makasih udah masih suka aku :3</p>
+
+        <div class="happy-footer-deco" aria-hidden="true">
+          <span>✿</span>
+          <span>✿</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="yippie-audio" src="assets/yippie.wav" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+
+</html>
